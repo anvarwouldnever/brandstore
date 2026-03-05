@@ -1,7 +1,7 @@
 {
   "name": "brandstore",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "index.tsx",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,10 +9,33 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-navigation/native": "^7.1.31",
+    "@react-navigation/stack": "^7.8.2",
+    "axios": "^1.13.6",
     "expo": "~55.0.2",
+    "expo-checkbox": "~55.0.3",
+    "expo-dev-client": "~55.0.11",
+    "expo-device": "~55.0.9",
+    "expo-font": "~55.0.4",
+    "expo-network": "~55.0.8",
+    "expo-print": "~55.0.8",
+    "expo-screen-orientation": "~55.0.8",
+    "expo-secure-store": "~55.0.8",
+    "expo-splash-screen": "~55.0.10",
     "expo-status-bar": "~55.0.4",
+    "mobx-react-lite": "^4.1.1",
     "react": "19.2.0",
-    "react-native": "0.83.2"
+    "react-native": "0.83.2",
+    "react-native-gesture-handler": "~2.30.0",
+    "react-native-mask-input": "^1.2.3",
+    "react-native-modal": "^14.0.0-rc.1",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "typescript": "~5.9.2"
+  }
 }
