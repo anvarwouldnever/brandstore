@@ -5,7 +5,7 @@ import { navigationRef } from '../../navigation/utils/navigate'
 import { Ionicons } from '@expo/vector-icons'
 import Product from './Order/Product'
 
-const Order = ({ order } : any) => {
+const Order = ({ order, refresh } : any) => {
 
     const { s, vs } = useScale()
 
@@ -22,7 +22,7 @@ const Order = ({ order } : any) => {
     const delivery_period = order?.item?.delivery?.description
 
     return (
-        <TouchableOpacity onPress={() => navigationRef.navigate("Description", { order: order })} style={{ width: '100%', height: 'auto', backgroundColor: 'white', rowGap: vs(16), borderRadius: vs(10), paddingHorizontal: vs(12), paddingVertical: vs(16) }}>
+        <TouchableOpacity activeOpacity={0.8} onPress={() => navigationRef.navigate("Description", { order: order, refresh: refresh })} style={{ width: '100%', height: 'auto', backgroundColor: 'white', rowGap: vs(16), borderRadius: vs(10), paddingHorizontal: vs(12), paddingVertical: vs(16) }}>
 
             <View style={{ width: '100%', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
                 
@@ -90,7 +90,7 @@ const Order = ({ order } : any) => {
 
             </View>
 
-            <TouchableOpacity onPress={() => navigationRef.navigate("Description", { order: order })} style={{ flexDirection: 'row', columnGap: vs(5), alignItems: 'center', alignSelf: 'flex-end', marginTop: vs(15) }}>
+            <TouchableOpacity onPress={() => navigationRef.navigate("Description", { order: order, refresh: refresh })} style={{ flexDirection: 'row', columnGap: vs(5), alignItems: 'center', alignSelf: 'flex-end', marginTop: vs(15) }}>
 
                 <Text style={{ fontSize: vs(14) }}>Описание</Text>
 

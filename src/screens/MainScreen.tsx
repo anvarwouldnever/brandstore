@@ -6,6 +6,7 @@ import Order from './Main/Order'
 import { store } from './store/store'
 import { observer } from 'mobx-react-lite'
 import * as SplashScreen from 'expo-splash-screen';
+import { useFocusEffect } from '@react-navigation/native'
 
 const MainScreen = () => {
 
@@ -26,7 +27,7 @@ const MainScreen = () => {
 
             <FlatList 
                 data={filteredOrders}
-                renderItem={(order) => <Order order={order} />}
+                renderItem={(order) => <Order order={order} refresh={refresh} />}
                 keyExtractor={(item, index) => item.id?.toString() || index.toString()}
                 style={{ flex: 1 }}
                 contentContainerStyle={{ padding: vs(16), rowGap: vs(16), paddingBottom: vs(50) }}

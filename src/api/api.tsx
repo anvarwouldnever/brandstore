@@ -1,7 +1,7 @@
 import axios from "axios";
 import * as SecureStore from 'expo-secure-store';
 
-const BASE_URL = 'https://api.brandstore.uz/';
+const BASE_URL = 'https://api.bs365.uz/';
 
 const api = axios.create({
     baseURL: BASE_URL,
@@ -14,11 +14,11 @@ api.interceptors.request.use(
 
         config.headers['X-Requested-With'] = 'XMLHttpRequest';
         config.headers['Content-Type'] = 'application/json';
-        
+
         if (!config.skipAuth && token) {
             config.headers.Authorization = `Bearer ${token}`;
         }
-        
+
         return config;
     },
     (error) => Promise.reject(error)
